@@ -1,6 +1,6 @@
 import { useCallback } from 'react';
 import './App.css';
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 import Tabs, { Item } from 'devextreme-react/tabs';
 import notify from 'devextreme/ui/notify';
 import type { ItemClickEvent } from 'devextreme/ui/tabs';
